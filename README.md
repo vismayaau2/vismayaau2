@@ -1,153 +1,230 @@
-# 🤖 AI Career & Job Assistant
+# 👋 Hi, I'm Vismaya A U
 
-An AI-powered career assistant that helps students and job seekers create their professional profile, analyze skills, build resumes, find suitable jobs, and prepare for interviews.
+### 🤖 AI & Data Science Enthusiast | Python | Machine Learning | Data Science
 
----
-
-## 👤 Profile Builder
-
-The **Profile Builder** is the first step of the AI Career & Job Assistant.
-
-It collects the user's basic information, education, skills, experience, and career goals. This information is then used to provide personalized career recommendations.
-
-### 🎯 Purpose
-
-The Profile Builder helps users create a complete professional profile that can be used for:
-
-- 📄 Resume generation
-- 🧠 Skill analysis
-- 💼 Job recommendations
-- 🎤 Interview preparation
-- 📈 Career progress tracking
-- 🎯 Personalized career guidance
+📍 Thrissur, Kerala, India  
+📧 vismayaau23@gmail.com  
+📱 +91 7907343217
 
 ---
 
-## 📝 Profile Builder Steps
+## 👩‍💻 About Me
 
-The profile is created through a simple multi-step form.
+I am a motivated and enthusiastic **AI & Data Science learner** with a Bachelor's degree in **B.Sc Chemistry** and hands-on experience in Python, Data Science, Machine Learning, and Artificial Intelligence.
 
-### 1️⃣ Personal Details
+I am passionate about learning new technologies, solving real-world problems, and building practical AI/ML applications.
 
-Users enter their basic information:
-
-- Full Name
-- Email Address
-- Phone Number
-- Location
-- Short Bio
-
-**Example:**
-
-> A motivated and curious learner, passionate about AI, technology, and building a meaningful career in the IT field.
+I am currently looking for an opportunity in **AI, Data Science, Machine Learning, or Python development**, where I can contribute my skills while continuing to learn and grow.
 
 ---
 
-### 2️⃣ Education
+## 🎓 Education
 
-Users can add their educational qualifications.
+### 🤖 AI with Data Science
+**Adi Group of Institutions**  
+2026
 
-**Fields include:**
+### 🧪 Bachelor of Science – Chemistry
+**University of Calicut**  
+2025
 
-- Degree / Qualification
-- College / Institution
-- University
-- Year of Graduation
-- Specialization
-- Percentage / CGPA
-
-**Example:**
-
-| Qualification | Institution | Year |
-|---|---|---|
-| B.Sc Chemistry | ABC College | 2025 |
+### 🔬 Higher Secondary – Science
+**SMT GHSS Chelakkara**  
+2022
 
 ---
 
-### 3️⃣ Skills
+## 🛠️ Technical Skills
 
-Users can add their technical and soft skills.
-
-**Technical Skills:**
+### 💻 Programming
 - Python
 - SQL
+
+### 📊 Data Science
+- NumPy
+- Pandas
+- Matplotlib
+- Data Preprocessing
+- Data Analysis
+
+### 🤖 Machine Learning
+- Scikit-learn
+- Regression
+- Classification
+- Clustering
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM)
+- Decision Tree
+- Random Forest
+- Naive Bayes
+
+### 🧠 Artificial Intelligence
+- Computer Vision
+- Natural Language Processing (NLP)
+- AI Agents
+- Object Detection
+- YOLO
+
+### 🌐 Frameworks
+- Flask
+- Streamlit
+
+### 🔧 Tools
+- VS Code
+- Jupyter Notebook
+- Google Colab
+- Git
+- GitHub
+
+---
+
+# 🚀 Projects
+
+## 🩺 Disease Prediction System
+
+A machine learning application developed for disease prediction using Python and Scikit-learn.
+
+### Technologies
+- Python
+- Pandas
+- Scikit-learn
+- Machine Learning
+- Streamlit
+
+### Key Features
+- Data preprocessing
+- Categorical feature encoding
+- Machine learning model training
+- Disease prediction
+- Interactive prediction interface
+
+### Algorithms
+- Random Forest
+- Logistic Regression
+- Decision Tree
+- SVM
+
+---
+
+## 📱 Used Mobile Phone Price Prediction
+
+A machine learning application that predicts the price of used mobile phones based on relevant features.
+
+### Technologies
+- Python
+- Pandas
+- Scikit-learn
+- Flask
+- Machine Learning
+
+### Key Features
+- Data preprocessing
+- Feature handling
+- Linear Regression model
+- Model integration with Flask
+- Web-based prediction interface
+
+---
+
+## 🐾 Animal Detection System
+
+An image-based animal detection application developed using **YOLO and Python**.
+
+### Technologies
+- Python
+- YOLO
+- Computer Vision
+- Object Detection
+
+### Key Features
+- Upload animal images
+- Detect animals using a pretrained object detection model
+- Confidence-based detection
+- Display detection results
+
+---
+
+## 🤖 AI-Powered Application
+
+Developed an AI-based application using a Python backend with AI functionality.
+
+### Technologies
+- Python
+- Artificial Intelligence
+- Machine Learning
+- Flask / Streamlit
+
+The application demonstrates how AI models can be integrated into a practical software application.
+
+---
+
+# 📜 Certifications
+
+- **Data Science with Artificial Intelligence** — Adi Group of Institutions
+- **Python / Machine Learning Certification**
+- Other relevant AI & Data Science certifications
+
+---
+
+# 💡 Soft Skills
+
+- Problem Solving
+- Teamwork
+- Communication
+- Adaptability
+- Time Management
+- Continuous Learning
+- Positive Attitude
+- Strong Work Ethic
+
+---
+
+# 🌐 Languages
+
+- English
+- Malayalam
+- Hindi
+
+---
+
+# 🎯 Career Interests
+
+I am interested in opportunities related to:
+
+- 🤖 Artificial Intelligence
+- 📊 Data Science
+- 🧠 Machine Learning
+- 🐍 Python Development
+- 👁️ Computer Vision
+- 💬 NLP
+- 📈 Data Analysis
+
+---
+
+# 📫 Connect With Me
+
+📧 **Email:** vismayaau23@gmail.com
+
+💼 **LinkedIn:**  
+[linkedin.com/in/vismaya-au-937988407](https://www.linkedin.com/in/vismaya-au-937988407)
+
+🐙 **GitHub:**  
+[github.com/vismayaau2](https://github.com/vismayaau2)
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python
 - Machine Learning
 - Deep Learning
-- HTML
-- CSS
-- Git & GitHub
-
-**Soft Skills:**
-- Communication
-- Teamwork
-- Problem Solving
-- Time Management
-- Adaptability
-
-The selected skills can later be used by the AI system for skill-gap analysis and job recommendations.
+- Artificial Intelligence
+- Data Science
+- Generative AI
+- AI Agents
 
 ---
 
-### 4️⃣ Experience
+### ⭐ Thank you for visiting my profile!
 
-Users can add their professional experience.
-
-**Fields include:**
-
-- Job Title
-- Company Name
-- Employment Type
-- Start Date
-- End Date
-- Responsibilities
-- Projects
-
-Freshers can also select:
-
-> **Fresher / No Work Experience**
-
-and add their academic projects, internships, or certifications.
-
----
-
-### 5️⃣ Career Goals
-
-Users select their career interests and goals.
-
-**Information includes:**
-
-- Desired Job Role
-- Preferred Industry
-- Preferred Location
-- Career Interests
-- Expected Salary
-- Work Preference
-- Short-Term Goals
-- Long-Term Goals
-
-**Example:**
-
-> Interested in starting a career in AI, Data Science, or Software Development.
-
----
-
-## ⚙️ How Profile Builder Works
-
-```text
-User
-  ↓
-Personal Details
-  ↓
-Education
-  ↓
-Skills
-  ↓
-Experience
-  ↓
-Career Goals
-  ↓
-Complete Profile
-  ↓
-AI Career Analysis
-  ↓
-Resume + Jobs + Interview Preparation
+**"Learn → Build → Experiment → Grow 🚀"**
